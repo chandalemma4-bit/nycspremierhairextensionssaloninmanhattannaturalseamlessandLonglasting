@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Hair Extensions NYC | Honey Bliss Salon Manhattan</title>
+<meta name="description" content="Honey Bliss Salon provides expert hair extensions NYC — tape-in, keratin bond, micro link, hand tied, weft extensions and more in Manhattan. Call 646-630-9975 anytime."/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Calibri',sans-serif;font-weight:400;color:#1e293b;background:#f8fafc}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+
+header{background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08);position:sticky;top:0;z-index:100}
+.header-inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.header-phone{display:flex;align-items:center;gap:6px;color:#7c3aed;font-weight:700;font-size:15px;white-space:nowrap}
+nav{display:flex;align-items:center;gap:4px}
+nav a{padding:8px 13px;border-radius:8px;font-size:15px;color:#334155;font-weight:600;transition:background .2s,color .2s}
+nav a:hover,nav a.active{background:#f5f3ff;color:#7c3aed}
+.header-right{display:flex;align-items:center;gap:12px}
+.logo-wrap{display:flex;align-items:center;gap:10px}
+.logo-wrap img{height:52px;width:auto;max-width:160px;object-fit:contain;object-position:center;display:block;background:transparent}
+.logo-name{font-size:13px;font-weight:700;color:#1e293b;line-height:1.2;max-width:130px}
+.btn-book{background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;padding:9px 18px;border-radius:24px;font-size:14px;font-weight:700;white-space:nowrap;border:none;cursor:pointer;transition:opacity .2s;font-family:'Calibri',sans-serif}
+.btn-book:hover{opacity:.88}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px}
+.hamburger span{width:24px;height:2px;background:#1e293b;border-radius:2px}
+
+.page{display:none}
+.page.active{display:block}
+
+.hero{background:linear-gradient(135deg,#1a0533 0%,#0f0a1e 100%);color:#fff;padding:90px 20px 80px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=1400&q=80") center/cover no-repeat;opacity:.25}
+.hero-inner{position:relative;max-width:860px;margin:0 auto}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;line-height:1.2;margin-bottom:20px}
+.hero p{font-size:clamp(1rem,2.5vw,1.2rem);opacity:.92;max-width:660px;margin:0 auto 34px}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;padding:14px 30px;border-radius:30px;font-size:16px;font-weight:700;transition:transform .2s,opacity .2s;display:inline-block}
+.btn-primary:hover{transform:translateY(-2px);opacity:.9}
+.btn-outline{border:2px solid #fff;color:#fff;padding:13px 28px;border-radius:30px;font-size:16px;font-weight:700;transition:background .2s;display:inline-block}
+.btn-outline:hover{background:rgba(255,255,255,.15)}
+.trust-bar{display:flex;justify-content:center;gap:32px;flex-wrap:wrap;margin-top:50px;padding-top:40px;border-top:1px solid rgba(255,255,255,.2)}
+.trust-item{display:flex;flex-direction:column;align-items:center;gap:6px}
+.trust-item strong{font-size:1.6rem;font-weight:800}
+.trust-item span{font-size:.85rem;opacity:.85}
+
+section{padding:72px 20px}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-tag{display:inline-block;background:#f5f3ff;color:#7c3aed;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:4px 12px;border-radius:20px;margin-bottom:12px}
+.section-title{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;color:#1e293b;margin-bottom:14px}
+.section-sub{font-size:1.05rem;color:#64748b;max-width:620px}
+
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:48px}
+.intro-img{border-radius:20px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,.12)}
+.intro-img img{width:100%;height:380px;object-fit:cover}
+.intro-text p{font-size:1.02rem;line-height:1.8;color:#475569;margin-bottom:16px}
+.feature-list{list-style:none;margin-top:20px;display:flex;flex-direction:column;gap:10px}
+.feature-list li{display:flex;align-items:center;gap:10px;font-size:1rem;color:#334155}
+.check-icon{width:20px;height:20px;background:#7c3aed;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:48px}
+.prod-card{background:#fff;border-radius:18px;box-shadow:0 4px 20px rgba(0,0,0,.07);overflow:hidden;transition:transform .25s,box-shadow .25s}
+.prod-card:hover{transform:translateY(-6px);box-shadow:0 12px 40px rgba(0,0,0,.12)}
+.prod-card img{width:100%;height:200px;object-fit:cover}
+.prod-body{padding:20px}
+.prod-body h3{font-size:1.1rem;font-weight:700;color:#1e293b;margin-bottom:8px}
+.prod-body p{font-size:.93rem;line-height:1.65;color:#475569;margin-bottom:14px}
+.btn-sm{display:inline-block;background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;padding:9px 20px;border-radius:20px;font-size:.88rem;font-weight:700;transition:opacity .2s}
+.btn-sm:hover{opacity:.85}
+
+.svc-block{background:#fff;border-radius:20px;box-shadow:0 4px 24px rgba(0,0,0,.07);overflow:hidden;margin-bottom:32px;display:grid;grid-template-columns:1fr 1fr}
+.svc-block img{width:100%;height:320px;object-fit:cover}
+.svc-body{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.svc-body h2{font-size:1.45rem;font-weight:800;color:#1e293b;margin:10px 0 14px}
+.svc-body p{font-size:.97rem;line-height:1.8;color:#475569;margin-bottom:20px}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-top:48px}
+.about-img{border-radius:20px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,.1)}
+.about-img img{width:100%;height:420px;object-fit:cover}
+.about-text p{font-size:1.02rem;line-height:1.85;color:#475569;margin-bottom:18px}
+.values-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.value-card{background:#f8fafc;border-radius:14px;padding:18px;border:1px solid #e2e8f0}
+.value-card h4{font-size:1rem;font-weight:700;color:#1e293b;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.value-card p{font-size:.9rem;color:#64748b;line-height:1.6}
+
+.faq-list{max-width:760px;margin:40px auto 0;display:flex;flex-direction:column;gap:14px}
+.faq-item{border:1px solid #e2e8f0;border-radius:14px;overflow:hidden}
+.faq-q{padding:18px 22px;font-weight:700;font-size:1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;background:#fff;user-select:none;font-family:'Calibri',sans-serif;border:none;width:100%;text-align:left}
+.faq-q:hover{background:#f8fafc}
+.faq-a{padding:0 22px;max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s}
+.faq-a.open{max-height:220px;padding:0 22px 18px}
+.faq-a p{font-size:.97rem;line-height:1.75;color:#475569}
+.faq-arrow{transition:transform .3s;flex-shrink:0}
+.faq-arrow.open{transform:rotate(180deg)}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:48px}
+.contact-form-card{background:#fff;border-radius:20px;box-shadow:0 4px 24px rgba(0,0,0,.07);padding:36px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-size:.9rem;font-weight:700;color:#374151;margin-bottom:6px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 14px;border:1.5px solid #e2e8f0;border-radius:10px;font-family:'Calibri',sans-serif;font-size:.97rem;color:#1e293b;outline:none;transition:border .2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:#7c3aed}
+.form-group textarea{resize:vertical;min-height:110px}
+.btn-submit{width:100%;background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;border:none;padding:14px;border-radius:12px;font-size:1.05rem;font-weight:700;cursor:pointer;font-family:'Calibri',sans-serif;transition:opacity .2s}
+.btn-submit:hover{opacity:.88}
+.info-item{display:flex;gap:14px;align-items:flex-start;margin-bottom:22px}
+.info-icon{width:44px;height:44px;background:#f5f3ff;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.info-item p{font-size:.95rem;color:#475569;line-height:1.6}
+.info-item strong{display:block;color:#1e293b;font-size:1rem;margin-bottom:2px}
+.map-wrap{margin-top:24px;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.map-wrap iframe{width:100%;display:block}
+
+.related-searches{margin-top:40px;padding:24px;background:#fff;border-radius:16px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.related-searches h4{font-size:.9rem;font-weight:700;color:#64748b;margin-bottom:14px;text-transform:uppercase;letter-spacing:.06em}
+.tags-wrap{display:flex;flex-wrap:wrap;gap:8px}
+.tag-link{display:inline-block;padding:6px 14px;background:#f5f3ff;color:#7c3aed;border-radius:20px;font-size:.85rem;font-weight:600;transition:background .2s,color .2s;border:1px solid #ddd6fe}
+.tag-link:hover{background:#7c3aed;color:#fff}
+
+footer{background:#0f172a;color:#cbd5e1;padding:56px 20px 28px}
+.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:40px}
+.footer-brand img{height:56px;width:auto;max-width:180px;object-fit:contain;margin-bottom:16px;background:transparent}
+.footer-brand p{font-size:.93rem;line-height:1.7;color:#94a3b8;max-width:280px}
+.footer-col h4{font-size:.95rem;font-weight:700;color:#fff;margin-bottom:16px}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.footer-col ul li a{font-size:.9rem;color:#94a3b8;transition:color .2s}
+.footer-col ul li a:hover{color:#c026d3}
+.footer-contact-item{display:flex;align-items:flex-start;gap:8px;margin-bottom:12px;font-size:.9rem;color:#94a3b8}
+.footer-bottom{max-width:1200px;margin:40px auto 0;padding-top:24px;border-top:1px solid #1e293b;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:.85rem;color:#64748b}
+
+.float-call{position:fixed;bottom:28px;right:28px;z-index:200;background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(124,58,237,.45);animation:pulse 2.5s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 6px 24px rgba(124,58,237,.45)}50%{box-shadow:0 6px 36px rgba(192,38,211,.65)}}
+
+@media(max-width:900px){
+  .intro-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .svc-block{grid-template-columns:1fr}
+  .svc-block img{height:240px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .values-grid{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+  .hamburger{display:flex}
+  nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;padding:16px;box-shadow:0 8px 24px rgba(0,0,0,.1)}
+  nav.open{display:flex}
+  nav a{padding:12px 16px;border-radius:10px}
+  .header-phone span{display:none}
+  .logo-name{display:none}
+  .btn-book{padding:8px 14px;font-size:13px}
+  .footer-grid{grid-template-columns:1fr}
+  .trust-bar{gap:20px}
+}
+@media(max-width:700px){.svc-block{grid-template-columns:1fr !important}.svc-block img{height:220px !important}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a class="header-phone" href="tel:+16466309975">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      <span>646-630-9975</span>
+    </a>
+    <nav id="mainNav">
+      <a href="#" class="nav-link active" onclick="showPage('home',this);return false;">Home</a>
+      <a href="#" class="nav-link" onclick="showPage('about',this);return false;">About</a>
+      <a href="#" class="nav-link" onclick="showPage('services',this);return false;">Services</a>
+      <a href="#" class="nav-link" onclick="showPage('contact',this);return false;">Contact</a>
+    </nav>
+    <div class="header-right">
+      <div class="logo-wrap">
+        <img src="https://s.floomby.com/uploads/s/010526/jx8o7hAg.jpg?download=1&name=Screenshot-01-05-2026%2007:01:18.jpg"
+             alt="Hair Extensions NYC Logo"
+             loading="eager"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <div style="display:none;align-items:center;justify-content:center;width:48px;height:48px;background:linear-gradient(135deg,#7c3aed,#c026d3);border-radius:10px">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg>
+        </div>
+        <span class="logo-name">Hair Extensions NYC</span>
+      </div>
+      <button class="btn-book" onclick="showPage('contact',null)">Book Now</button>
+      <div class="hamburger" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HOME -->
+<div id="home" class="page active">
+  <div class="hero">
+    <div class="hero-inner">
+      <h1>NYC's Premier Hair Extensions Salon in Manhattan — Natural, Seamless & Long-Lasting</h1>
+      <p>Honey Bliss Salon delivers expert hair extensions in NYC — tape-in, keratin bond, micro link, hand tied, weft extensions and full hair care services in the heart of Manhattan. Beautiful, voluminous hair — guaranteed results every time.</p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="tel:+16466309975">Call 646-630-9975</a>
+        <a class="btn-outline" href="#" onclick="showPage('services',null);return false;">Our Services</a>
+      </div>
+      <div class="trust-bar">
+        <div class="trust-item"><strong>Mon–Fri</strong><span>10am – 8pm</span></div>
+        <div class="trust-item"><strong>Sat</strong><span>10am – 7pm</span></div>
+        <div class="trust-item"><strong>Sun</strong><span>10am – 6pm</span></div>
+        <div class="trust-item"><strong>5-Star</strong><span>Rated Salon</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section style="background:#fff">
+    <div class="section-inner">
+      <div style="text-align:center">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Manhattan's Top Destination for Hair Extensions & Hair Care</h2>
+        <p class="section-sub" style="margin:0 auto">At Honey Bliss Salon, we specialize in delivering the best hair extensions in NYC — tape-in, keratin bond, micro link, hand tied, weft and more. Our expert stylists are here to give you the length, volume and confidence you deserve.</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-img">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=800&q=80" alt="Hair Extensions NYC - Honey Bliss Salon Manhattan" loading="lazy"/>
+        </div>
+        <div class="intro-text">
+          <p>Finding a trusted salon for premium, natural-looking hair extensions in New York City can be a challenge. At Honey Bliss Salon, we offer professional hair extension services and a full range of hair care treatments that transform your look — from seamless tape-in extensions to hand tied wefts and keratin bond methods — at affordable prices right in Manhattan.</p>
+          <p>We offer tape-in extensions, keratin bond extensions, micro link extensions, hand tied extensions, weft extensions, professional color matching, hair coloring, highlights, balayage, keratin smoothing, deep conditioning treatments, and hair gloss and shine services. Our stylists use only premium-quality hair and products for results that are safe, beautiful and long-lasting.</p>
+          <p>Located at 1216 Lexington Ave # 4b, New York, NY 10028 in the Upper East Side, we serve clients across Manhattan, NYC and surrounding boroughs. When you search for the best hair extensions near me in NYC, Honey Bliss Salon is the name you can trust — open Mon–Fri 10am–8pm, Sat 10am–7pm, Sun 10am–6pm.</p>
+          <ul class="feature-list">
+            <li><div class="check-icon"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Expert stylists specializing in all types of hair extensions</li>
+            <li><div class="check-icon"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Tape-in, keratin bond, micro link, hand tied & weft extensions</li>
+            <li><div class="check-icon"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Custom color matching for a seamless, natural finish</li>
+            <li><div class="check-icon"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Affordable, transparent pricing — no hidden fees</li>
+            <li><div class="check-icon"><svg width="11" height="11" viewBox="0 0 12 12" fill="none"><polyline points="2,6 5,9 10,3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Conveniently located in the Upper East Side, Manhattan</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Related Searches -->
+      <div class="related-searches">
+        <h4>Related Searches</h4>
+        <div class="tags-wrap">
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">hair salon</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">top hair salon</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">best hair salon</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">hair extensions</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">tape in hair extensions</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">keratin bond extensions</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">micro link extensions</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">hand tied extensions</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">weft extensions</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">professional hair extensions</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">natural looking extensions</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">premium hair extensions</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">hair extension salon</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">expert hair extension stylist</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">hair volume extensions</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">hair length extensions</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">seamless hair extensions</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">custom color match extensions</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">luxury hair extensions</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">best hair extensions salon</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">hair transformation services</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">salon hair extensions</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">long lasting hair extensions</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">honey bliss salon extensions</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">Manhattan</a>
+          <a href="https://www.google.com/maps?cid=11720580668747043724" class="tag-link" target="_blank">NYC</a>
+          <a href="http://www.honeyblisssalon.com/" class="tag-link" target="_blank">New York City, NY</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE PREVIEW CARDS -->
+  <section style="background:#f8fafc">
+    <div class="section-inner">
+      <div style="text-align:center">
+        <span class="section-tag">Our Services</span>
+        <h2 class="section-title">Complete Hair Extension Services for Every Woman</h2>
+        <p class="section-sub" style="margin:0 auto">From tape-in and keratin bond to micro link, hand tied and weft extensions — we cover every hair extension method with skill, precision and care.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="prod-card">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80" alt="Tape-In Hair Extensions NYC Manhattan" loading="lazy"/>
+          <div class="prod-body">
+            <h3>Tape-In & Keratin Bond Extensions</h3>
+            <p>Our most popular methods — tape-in extensions offer a flat, seamless finish while keratin bond extensions provide individual strand placement for maximum natural movement and volume.</p>
+            <a class="btn-sm" href="#" onclick="showPage('services',null);return false;">Learn More</a>
+          </div>
+        </div>
+        <div class="prod-card">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80" alt="Hand Tied Weft Hair Extensions NYC" loading="lazy"/>
+          <div class="prod-body">
+            <h3>Hand Tied & Weft Extensions</h3>
+            <p>Hand tied extensions are ideal for fine hair, offering the lightest, most natural feel. Weft extensions deliver dramatic volume and length in a single session — perfect for a full hair transformation.</p>
+            <a class="btn-sm" href="#" onclick="showPage('services',null);return false;">Learn More</a>
+          </div>
+        </div>
+        <div class="prod-card">
+          <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=800&q=80" alt="Micro Link Extensions Color Matching NYC Salon" loading="lazy"/>
+          <div class="prod-body">
+            <h3>Micro Link Extensions & Color Matching</h3>
+            <p>Micro link extensions require no heat or glue — small metal rings attach individual strands for a damage-free, long-lasting result. We custom color-match every set for a perfectly seamless blend.</p>
+            <a class="btn-sm" href="#" onclick="showPage('services',null);return false;">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:36px">
+        <a class="btn-primary" href="#" onclick="showPage('services',null);return false;">See All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="background:linear-gradient(135deg,#1a0533,#0f0a1e);padding:64px 20px;text-align:center">
+    <div class="section-inner">
+      <h2 style="font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;color:#fff;margin-bottom:16px">Ready for a Stunning Hair Extension Transformation in Manhattan?</h2>
+      <p style="color:rgba(255,255,255,.88);font-size:1.05rem;max-width:560px;margin:0 auto 32px">Call us now or book an appointment. Our team is available Mon–Fri 10am–8pm, Sat 10am–7pm, Sun 10am–6pm for all hair extension services in NYC.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <a class="btn-primary" href="tel:+16466309975">Call 646-630-9975</a>
+        <a class="btn-outline" href="#" onclick="showPage('contact',null);return false;">Book an Appointment</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="page">
+  <div style="background:linear-gradient(135deg,#1a0533,#0f0a1e);padding:64px 20px 56px;text-align:center">
+    <span class="section-tag" style="background:rgba(255,255,255,.2);color:#fff">About Us</span>
+    <h1 style="color:#fff;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;margin-top:10px">About Hair Extensions NYC</h1>
+    <p style="color:rgba(255,255,255,.88);font-size:1.05rem;max-width:580px;margin:14px auto 0">Manhattan's dedicated hair extension experts — tape-in, keratin bond, micro link, hand tied, weft extensions and more in the heart of NYC's Upper East Side</p>
+  </div>
+
+  <section style="background:#f1f5f9">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div>
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title">Built for New York Women, Trusted Across Manhattan</h2>
+          <div class="about-text">
+            <p>Honey Bliss Salon was founded with a clear mission: to give New York women access to world-class hair extensions and professional hair care — especially premium tape-in, keratin bond, micro link, hand tied and weft extension services — at prices that are fair and transparent. We understand that beautiful, voluminous hair is not a luxury, it is a confidence booster, and every client who walks through our doors deserves to leave looking and feeling their absolute best.</p>
+            <p>Located at 1216 Lexington Ave # 4b, New York, NY 10028 in the Upper East Side, we serve clients from across Manhattan and the greater NYC area. Our skilled stylists bring years of hands-on experience in all hair extension methods, custom color matching, balayage, highlights, keratin smoothing, deep conditioning, and hair repair services.</p>
+            <p>We have built our reputation on three foundations: quality, care and trust. When you visit Honey Bliss Salon, you are welcomed by experienced extension specialists who listen to your hair goals, assess your hair type honestly and deliver results that exceed your expectations. We use only premium-quality hair and professional products because your health matters as much as your style.</p>
+            <p>From a subtle volume boost to a dramatic full-length transformation, our team handles every extension service with the same dedication and attention to detail. We take pride in making every client feel pampered, heard and beautiful.</p>
+          </div>
+          <div class="values-grid">
+            <div class="value-card">
+              <h4><svg width="18" height="18" fill="none" stroke="#7c3aed" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Premium Hair Quality</h4>
+              <p>We use only top-grade, ethically sourced hair for every extension method and treatment.</p>
+            </div>
+            <div class="value-card">
+              <h4><svg width="18" height="18" fill="none" stroke="#c026d3" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>On-Time Service</h4>
+              <p>We respect your schedule and ensure every appointment runs smoothly and efficiently.</p>
+            </div>
+            <div class="value-card">
+              <h4><svg width="18" height="18" fill="none" stroke="#7c3aed" stroke-width="2" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>Expert Stylists</h4>
+              <p>Our extension specialists are trained in all methods — tape-in, bond, micro link, hand tied and weft.</p>
+            </div>
+            <div class="value-card">
+              <h4><svg width="18" height="18" fill="none" stroke="#c026d3" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>Local & Trusted</h4>
+              <p>We are a proud NYC salon serving our Manhattan community and neighbors every single day.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=800&q=80" alt="Hair Extensions NYC - Professional Hair Care Manhattan" loading="lazy"/>
+          </div>
+          <div style="background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 20px rgba(0,0,0,.07);margin-top:24px">
+            <h3 style="font-weight:700;color:#1e293b;margin-bottom:14px">Our Approach to Hair Extensions</h3>
+            <p style="font-size:.97rem;line-height:1.75;color:#475569">We begin every appointment with a thorough consultation to understand your hair type, history and extension goals. We assess your natural hair's thickness, texture and condition to recommend the best extension method for you. We then carefully color-match and blend your extensions for a seamless, undetectable finish. Whether you want tape-in for a flat, low-profile look, keratin bond for natural movement, micro link for a heat-free option, or hand tied wefts for the lightest feel — we match the right method to your lifestyle and deliver stunning, long-lasting results every time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="background:#fff;padding:72px 20px">
+    <div class="section-inner" style="text-align:center">
+      <span class="section-tag">FAQ</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-sub" style="margin:0 auto">Common questions about our hair extension services in Manhattan, NYC.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">What hair extension methods do you offer?<svg class="faq-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a"><p>We offer a full range of hair extension methods including tape-in extensions, keratin bond extensions, micro link extensions, hand tied extensions and weft extensions. We also provide custom color matching, maintenance appointments and removal services. Our extension specialists will recommend the best method for your hair type and lifestyle during your consultation.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Which extension method is best for fine hair?<svg class="faq-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a"><p>For fine hair, we typically recommend hand tied extensions or tape-in extensions, as both methods are lightweight and lay very flat against the scalp. Micro link extensions are also an excellent heat-free, glue-free option for fine hair. During your consultation, our stylists will assess your hair and recommend the most suitable method for a natural, undetectable result.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Do you custom color-match hair extensions?<svg class="faq-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a"><p>Yes. Custom color matching is a key part of every extension service at Honey Bliss Salon. We carefully select and blend extension hair to match your natural color, highlights and undertones for a perfectly seamless finish. We can also color the extensions prior to application if needed to achieve an exact match.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Are your hair extension services affordable?<svg class="faq-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a"><p>Absolutely. Honey Bliss Salon is known for providing high-quality hair extensions at competitive, transparent prices. We give you a full upfront quote before any service begins — no hidden fees, no surprises. We accept both Cash and Credit Card for your convenience. Our goal is to make premium hair extensions accessible to every New Yorker.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">What are your salon hours and location?<svg class="faq-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="faq-a"><p>We are located at 1216 Lexington Ave # 4b, New York, NY 10028 in the Upper East Side, Manhattan. Our hours are Monday–Friday 10am–8pm, Saturday 10am–7pm, and Sunday 10am–6pm. Call us at 646-630-9975 or visit honeyblisssalon.com to book your appointment.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- SERVICES -->
+<div id="services" class="page">
+  <div style="background:linear-gradient(135deg,#1a0533,#0f0a1e);padding:64px 20px 56px;text-align:center">
+    <span class="section-tag" style="background:rgba(255,255,255,.2);color:#fff">Our Services</span>
+    <h1 style="color:#fff;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;margin-top:10px">Hair Extension Services in Manhattan, NYC</h1>
+    <p style="color:rgba(255,255,255,.88);font-size:1.05rem;max-width:580px;margin:14px auto 0">Tape-in, keratin bond, micro link, hand tied, weft extensions and more — Mon–Fri 10am–8pm, Sat 10am–7pm, Sun 10am–6pm</p>
+  </div>
+
+  <section style="background:#f8fafc;padding:72px 20px">
+    <div class="section-inner">
+
+      <!-- Service 1 -->
+      <div class="svc-block">
+        <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=800&q=80" alt="Tape-In Hair Extensions NYC Manhattan" loading="lazy"/>
+        <div class="svc-body">
+          <span class="section-tag">Service 01</span>
+          <h2>Tape-In Hair Extensions</h2>
+          <p>Tape-in extensions are one of the most popular and versatile methods available, and for good reason. At Honey Bliss Salon, we apply premium tape-in wefts that lay completely flat against the scalp, making them virtually undetectable under your natural hair. The result is a seamless, natural-looking finish that adds both length and volume without any bulk. Tape-ins are quick to apply, comfortable to wear and easy to maintain. They are ideal for women who want a dramatic transformation without committing to a permanent change. Call 646-630-9975 to book your tape-in extension appointment at our Upper East Side salon today.</p>
+          <a class="btn-sm" style="align-self:flex-start" href="#" onclick="showPage('contact',null);return false;">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="svc-block">
+        <div class="svc-body">
+          <span class="section-tag">Service 02</span>
+          <h2>Keratin Bond Hair Extensions</h2>
+          <p>Keratin bond extensions — also known as fusion extensions — offer individual strand placement for the most natural movement and feel. At Honey Bliss Salon, we use high-quality keratin-tipped extensions that are fused to your natural hair strand by strand using a low-heat tool. The result is a completely customizable, long-lasting set of extensions that blends flawlessly with your natural hair. Keratin bond extensions are ideal for women with medium to thick hair who want maximum volume, length and flexibility in how they style their hair. Book your keratin bond consultation today at our Manhattan salon.</p>
+          <a class="btn-sm" style="align-self:flex-start" href="#" onclick="showPage('contact',null);return false;">Book Now</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80" alt="Keratin Bond Hair Extensions Manhattan NYC Salon" loading="lazy"/>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="svc-block">
+        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80" alt="Micro Link Hair Extensions NYC Manhattan" loading="lazy"/>
+        <div class="svc-body">
+          <span class="section-tag">Service 03</span>
+          <h2>Micro Link Hair Extensions</h2>
+          <p>Micro link extensions — also called micro bead or I-tip extensions — are one of the most gentle and damage-free methods available. At Honey Bliss Salon, we attach individual extension strands to small sections of your natural hair using tiny metal rings — no heat, no glue, no chemicals. This makes micro link extensions an excellent choice for women with fine, fragile or chemically treated hair. The extensions move and feel completely natural, and they can be repositioned as your hair grows. With proper care, micro link extensions last for several months. Call 646-630-9975 to schedule your micro link consultation at our Upper East Side salon.</p>
+          <a class="btn-sm" style="align-self:flex-start" href="#" onclick="showPage('contact',null);return false;">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="svc-block">
+        <div class="svc-body">
+          <span class="section-tag">Service 04</span>
+          <h2>Hand Tied Hair Extensions</h2>
+          <p>Hand tied extensions are the lightest, most comfortable extension method available — ideal for women with fine or thin hair who want volume and length without any weight or bulk. At Honey Bliss Salon, our hand tied wefts are custom sewn and attached using a bead-and-sew technique that lies flat against the scalp with minimal visibility. The result is incredibly natural-looking, lightweight extensions that move freely and blend seamlessly with your own hair. Hand tied extensions are also one of the healthiest methods for your natural hair, as they distribute weight evenly and place minimal tension on the scalp. Book your hand tied extension appointment today.</p>
+          <a class="btn-sm" style="align-self:flex-start" href="tel:+16466309975">Call Now</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=800&q=80" alt="Hand Tied Hair Extensions NYC Manhattan Salon" loading="lazy"/>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="svc-block">
+        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=800&q=80" alt="Weft Hair Extensions NYC Manhattan" loading="lazy"/>
+        <div class="svc-body">
+          <span class="section-tag">Service 05</span>
+          <h2>Weft Hair Extensions</h2>
+          <p>Weft extensions deliver the most dramatic volume and length transformation in a single session. At Honey Bliss Salon, we offer machine weft and hand tied weft options that can be applied using a variety of techniques to suit your hair type and desired result. Weft extensions cover a wider area of the head in fewer pieces, making application faster and maintenance simpler than individual strand methods. We custom color-match every weft set to your natural hair for a flawless, seamless blend that looks completely natural. Whether you want a subtle volume boost or a full hair makeover, weft extensions deliver stunning, long-lasting results right here in the Upper East Side, Manhattan.</p>
+          <a class="btn-sm" style="align-self:flex-start" href="#" onclick="showPage('contact',null);return false;">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="svc-block">
+        <div class="svc-body">
+          <span class="section-tag">Service 06</span>
+          <h2>Hair Gloss, Shine & Deep Conditioning</h2>
+          <p>Keep your extensions and natural hair looking their absolute best with our professional hair gloss, shine and deep conditioning treatments at Honey Bliss Salon. Our gloss treatments add brilliant, mirror-like shine while enhancing color vibrancy — perfect for refreshing extension color between appointments. Our deep conditioning and hair repair services restore moisture, strength and elasticity to both your natural hair and extension hair, keeping everything healthy and lustrous. Regular conditioning treatments are essential for prolonging the life of your extensions and maintaining the health of your scalp and natural strands. Call 646-630-9975 to schedule your treatment at our Upper East Side salon today.</p>
+          <a class="btn-sm" style="align-self:flex-start" href="#" onclick="showPage('contact',null);return false;">Book Now</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=800&q=80" alt="Hair Gloss Deep Conditioning NYC Extensions Salon" loading="lazy"/>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="page">
+  <div style="background:linear-gradient(135deg,#1a0533,#0f0a1e);padding:64px 20px 56px;text-align:center">
+    <span class="section-tag" style="background:rgba(255,255,255,.2);color:#fff">Get in Touch</span>
+    <h1 style="color:#fff;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;margin-top:10px">Contact Hair Extensions NYC</h1>
+    <p style="color:rgba(255,255,255,.88);font-size:1.05rem;max-width:580px;margin:14px auto 0">Call, visit or send a message. We are available Mon–Fri 10am–8pm, Sat 10am–7pm, Sun 10am–6pm for all hair extension needs in NYC.</p>
+  </div>
+
+  <section style="background:#f8fafc;padding:72px 20px">
+    <div class="section-inner">
+      <p style="font-size:1.02rem;line-height:1.8;color:#475569;max-width:820px;margin:0 auto 48px">Whether you need to book a tape-in, keratin bond, micro link, hand tied or weft extension appointment, Honey Bliss Salon is ready to help. We serve clients across Manhattan and NYC — Mon–Fri 10am–8pm, Sat 10am–7pm, Sun 10am–6pm. Located at 1216 Lexington Ave # 4b, New York, NY 10028 — call us at 646-630-9975 or fill out the form below. We accept Cash and Credit Card. For urgent inquiries, please call us directly for the fastest response.</p>
+      <div class="contact-grid">
+        <div class="contact-form-card">
+          <h2 style="font-size:1.4rem;font-weight:800;color:#1e293b;margin-bottom:24px">Send Us a Message</h2>
+          <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your full name"/></div>
+          <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="Your phone number"/></div>
+          <div class="form-group"><label>Email Address</label><input type="email" placeholder="Your email address"/></div>
+          <div class="form-group">
+            <label>Service Needed</label>
+            <select>
+              <option value="">Select a service</option>
+              <option>Tape-In Hair Extensions</option>
+              <option>Keratin Bond Extensions</option>
+              <option>Micro Link Extensions</option>
+              <option>Hand Tied Extensions</option>
+              <option>Weft Extensions</option>
+              <option>Extension Maintenance / Move-Up</option>
+              <option>Extension Removal</option>
+              <option>Custom Color Matching</option>
+              <option>Hair Gloss & Shine</option>
+              <option>Deep Conditioning</option>
+              <option>Hair Repair Treatment</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message</label><textarea placeholder="Describe your hair goals, hair type, extension method you're interested in, or any questions you have for our team..."></textarea></div>
+          <button class="btn-submit" onclick="handleSubmit(this)">Send Message</button>
+        </div>
+        <div>
+          <h3 style="font-size:1.3rem;font-weight:700;color:#1e293b;margin-bottom:20px">Contact Information</h3>
+          <div class="info-item">
+            <div class="info-icon"><svg width="20" height="20" fill="none" stroke="#7c3aed" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+            <div><strong>Phone</strong><p><a href="tel:+16466309975" style="color:#7c3aed">646-630-9975</a></p></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="20" height="20" fill="none" stroke="#7c3aed" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><strong>Address</strong><p>1216 Lexington Ave # 4b, New York, NY 10028</p></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="20" height="20" fill="none" stroke="#7c3aed" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg></div>
+            <div><strong>Website</strong><p><a href="http://www.honeyblisssalon.com/" style="color:#7c3aed" target="_blank">honeyblisssalon.com</a></p></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="20" height="20" fill="none" stroke="#7c3aed" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><strong>Hours</strong><p>Mon–Fri: 10:00 AM – 8:00 PM<br/>Saturday: 10:00 AM – 7:00 PM<br/>Sunday: 10:00 AM – 6:00 PM</p></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="20" height="20" fill="none" stroke="#7c3aed" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+            <div><strong>Payment</strong><p>Cash & Credit Card Accepted</p></div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><svg width="20" height="20" fill="none" stroke="#7c3aed" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><strong>Google Maps</strong><p><a href="https://www.google.com/maps?cid=11720580668747043724" style="color:#7c3aed" target="_blank">View on Google Maps</a></p></div>
+          </div>
+          <div class="map-wrap">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.3076840250505!2d-73.95753619999999!3d40.777249399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2595dfb0b9349%3A0xa2a7de0519fa538c!2zSGHRlnIgRXh0ZW5zaW9ucyBOzqVD!5e0!3m2!1sen!2s!4v1780162112489!5m2!1sen!2s" width="600" height="320" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="https://s.floomby.com/uploads/s/010526/jx8o7hAg.jpg?download=1&name=Screenshot-01-05-2026%2007:01:18.jpg"
+           alt="Hair Extensions NYC Logo"
+           onerror="this.style.display='none'"/>
+      <p>Hair Extensions NYC at Honey Bliss Salon is Manhattan's trusted expert for tape-in, keratin bond, micro link, hand tied and weft hair extensions. Serving all of NYC — Mon–Fri 10am–8pm, Sat 10am–7pm, Sun 10am–6pm.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('home',null);return false;">Home</a></li>
+        <li><a href="#" onclick="showPage('about',null);return false;">About Us</a></li>
+        <li><a href="#" onclick="showPage('services',null);return false;">Services</a></li>
+        <li><a href="#" onclick="showPage('contact',null);return false;">Contact</a></li>
+        <li><a href="http://www.honeyblisssalon.com/" target="_blank" rel="noopener">Our Website</a></li>
+        <li><a href="https://www.google.com/maps?cid=11720580668747043724" target="_blank" rel="noopener">Google Maps Listing</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('services',null);return false;">Tape-In Extensions</a></li>
+        <li><a href="#" onclick="showPage('services',null);return false;">Keratin Bond Extensions</a></li>
+        <li><a href="#" onclick="showPage('services',null);return false;">Micro Link Extensions</a></li>
+        <li><a href="#" onclick="showPage('services',null);return false;">Hand Tied Extensions</a></li>
+        <li><a href="#" onclick="showPage('services',null);return false;">Weft Extensions</a></li>
+        <li><a href="#" onclick="showPage('services',null);return false;">Hair Gloss & Conditioning</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <div class="footer-contact-item">
+        <svg width="16" height="16" fill="none" stroke="#c026d3" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>1216 Lexington Ave # 4b, New York, NY 10028</span>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="16" height="16" fill="none" stroke="#c026d3" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        <a href="tel:+16466309975" style="color:#94a3b8">646-630-9975</a>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="16" height="16" fill="none" stroke="#c026d3" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+        <a href="http://www.honeyblisssalon.com/" style="color:#94a3b8" target="_blank">honeyblisssalon.com</a>
+      </div>
+      <div class="footer-contact-item">
+        <svg width="16" height="16" fill="none" stroke="#c026d3" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Mon–Fri: 10am–8pm | Sat: 10am–7pm | Sun: 10am–6pm</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Hair Extensions NYC | Honey Bliss Salon. All rights reserved.</span>
+    <span>Hair Extensions NYC | Manhattan, NY</span>
+  </div>
+</footer>
+
+<!-- FLOATING CALL -->
+<a class="float-call" href="tel:+16466309975" aria-label="Call Hair Extensions NYC">
+  <svg width="26" height="26" fill="none" stroke="#fff" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+</a>
+
+<script>
+function showPage(id,linkEl){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('.nav-link').forEach(a=>a.classList.remove('active'));
+  if(linkEl){linkEl.classList.add('active');}
+  else{document.querySelectorAll('.nav-link').forEach(a=>{if(a.getAttribute('onclick')&&a.getAttribute('onclick').includes("'"+id+"'"))a.classList.add('active');});}
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(document.getElementById('mainNav').classList.contains('open'))toggleNav();
+}
+function toggleNav(){document.getElementById('mainNav').classList.toggle('open');}
+function toggleFaq(btn){
+  const ans=btn.nextElementSibling;
+  const arrow=btn.querySelector('.faq-arrow');
+  const isOpen=ans.classList.contains('open');
+  document.querySelectorAll('.faq-a').forEach(a=>a.classList.remove('open'));
+  document.querySelectorAll('.faq-arrow').forEach(a=>a.classList.remove('open'));
+  if(!isOpen){ans.classList.add('open');arrow.classList.add('open');}
+}
+function handleSubmit(btn){
+  btn.textContent='Message Sent! We will be in touch shortly.';
+  btn.style.background='#16a34a';
+  btn.disabled=true;
+}
+</script>
+</body>
+</html>
